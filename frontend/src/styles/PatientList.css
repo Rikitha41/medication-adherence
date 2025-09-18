@@ -1,0 +1,79 @@
+:root {
+  --primary-color: #ffafcc;
+  --background-color: #fff0f5;
+  --text-color: #333;
+  --heading-color: #d6336c;
+  --paragraph-color: #555;
+}
+
+.patient-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 30px;
+  min-height: 80vh;
+  background-color: var(--background-color);
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  margin: 20px;
+}
+
+.patient-heading {
+  color: var(--heading-color);
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.filters {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.filter-input {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+  font-size: 1rem;
+}
+
+.filter-input:focus {
+  border-color: var(--primary-color);
+  box-shadow: 0 0 5px var(--primary-color);
+}
+
+.patient-table {
+  width: 100%;
+  max-width: 1000px;
+  border-collapse: collapse;
+  text-align: left;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.patient-table th,
+.patient-table td {
+  padding: 12px 15px;
+}
+
+.patient-table th {
+  background-color: var(--primary-color);
+  color: #fff;
+}
+
+.patient-table tr:nth-child(even) {
+  background-color: #ffe6f0;
+}
+
+.patient-table tr:hover {
+  background-color: #ffd1e0;
+}
+
+.loading-text {
+  font-size: 1.2rem;
+  color: var(--paragraph-color);
+}

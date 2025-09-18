@@ -1,0 +1,29 @@
+:root {
+  --primary-color: #ffafcc;
+  --background-color: #fff0f5;
+  --text-color: #333;
+  --heading-color: #d6336c;
+}
+
+.navbar {
+  display: flex;
+  gap: 20px;
+  padding: 15px 30px;
+  background-color: var(--primary-color);
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 500;
+  transition: color 0.3s, transform 0.2s;
+}
+
+.nav-link:hover {
+  color: var(--heading-color);
+  transform: scale(1.05);
+}

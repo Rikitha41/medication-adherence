@@ -1,0 +1,106 @@
+:root {
+  --primary-color: #FFAFCC;
+  --background-color: #fff0f5;
+  --heading-color: #d6336c;
+  --text-color: #333;
+  --input-border-color: #d9d9d9;
+  --input-focus-color: #d6336c;
+  --button-color: #d6336c;
+  --button-hover: #ff7bac;
+  --label-color: #555;
+}
+
+/* Container */
+.add-patient-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px;
+  min-height: 80vh;
+  background-color: var(--background-color);
+  border-radius: 15px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+  max-width: 700px;
+  margin: 40px auto;
+}
+
+/* Heading */
+.add-patient-container h2 {
+  color: var(--heading-color);
+  margin-bottom: 30px;
+  font-size: 2rem;
+  text-align: center;
+}
+
+/* Form styling */
+.add-patient-container form {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px 30px;
+}
+
+.add-patient-container form label {
+  display: flex;
+  flex-direction: column;
+  font-size: 0.95rem;
+  color: var(--label-color);
+  margin-bottom: 5px;
+}
+
+/* Make all inputs full width of column */
+.add-patient-container input[type="text"],
+.add-patient-container input[type="number"],
+.add-patient-container input[type="date"] {
+  width: 100%;       /* full width */
+  box-sizing: border-box; /* include padding in width */
+  padding: 12px 15px;
+  border: 1px solid var(--input-border-color);
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+  box-shadow: inset 0 1px 3px rgba(0,0,0,0.05);
+  transition: 0.3s;
+}
+
+.add-patient-container input:focus {
+  border-color: var(--input-focus-color);
+  box-shadow: 0 0 5px rgba(214, 51, 108, 0.3);
+}
+
+/* Checkbox styling */
+.add-patient-container label.checkbox-label {
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+  margin-top: 5px;
+}
+
+/* Full-width elements (checkbox & button) */
+.add-patient-container form .full-width {
+  grid-column: 1 / -1;
+}
+
+/* Button styling */
+.add-patient-container button {
+  padding: 14px 20px;
+  background-color: var(--button-color);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+  width: 100%;
+}
+
+.add-patient-container button:hover {
+  background-color: var(--button-hover);
+}
+
+/* Responsive adjustments */
+@media (max-width: 700px) {
+  .add-patient-container form {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,22 @@
+:root {
+  --primary-color: #ffafcc;
+  --background-color: #fff0f5;
+  --text-color: #333;
+  --heading-color: #d6336c;
+  --footer-bg: #ffe6f0;
+}
+
+.footer {
+  text-align: center;
+  padding: 20px;
+  margin-top: 20px;
+  background-color: var(--footer-bg);
+  color: var(--text-color);
+  border-radius: 10px;
+  box-shadow: 0 -4px 10px rgba(0,0,0,0.05);
+  font-size: 0.95rem;
+}
+
+.footer p {
+  margin: 5px 0;
+}

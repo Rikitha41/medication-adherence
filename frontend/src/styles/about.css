@@ -1,0 +1,51 @@
+:root {
+  --primary-color: #FFAFCC;
+  --background-color: #fff0f5;
+  --heading-color: #d6336c;
+  --paragraph-color: #555;
+  --list-color: #444;
+}
+
+/* Container for About component */
+.about-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+  min-height: 80vh;
+  background-color: var(--background-color);
+  text-align: center;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Heading style */
+.about-container h1 {
+  color: var(--heading-color);
+  margin-bottom: 20px;
+  font-size: 2.5rem;
+}
+
+/* Paragraph style */
+.about-container p {
+  color: var(--paragraph-color);
+  font-size: 1.2rem;
+  line-height: 1.6;
+  max-width: 700px;
+  margin-bottom: 15px;
+}
+
+/* List style */
+.about-container ul {
+  text-align: left; /* keep list items aligned */
+  max-width: 700px;
+  margin-bottom: 20px;
+  padding-left: 20px;
+}
+
+.about-container ul li {
+  color: var(--list-color);
+  font-size: 1.1rem;
+  margin-bottom: 8px;
+}

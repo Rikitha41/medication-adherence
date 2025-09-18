@@ -1,0 +1,133 @@
+:root {
+  --primary-color: #ffafcc;
+  --background-color: #fff0f5;
+  --text-color: #333;
+  --heading-color: #d6336c;
+  --paragraph-color: #555;
+}
+
+.dashboard-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 30px;
+  min-height: 80vh;
+  background-color: var(--background-color);
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  margin: 20px;
+}
+
+.dashboard-heading {
+  color: var(--heading-color);
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.download-btn {
+  padding: 8px 16px;
+  margin-bottom: 20px;
+  border: none;
+  background-color: var(--primary-color);
+  color: #fff;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.download-btn:hover {
+  background-color: #ff85b0;
+}
+
+.filters {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.filter-input {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+.filter-input:focus {
+  border-color: var(--primary-color);
+  box-shadow: 0 0 5px var(--primary-color);
+}
+
+.chart-container {
+  width: 90%;
+  max-width: 700px;
+  margin-bottom: 50px;
+  text-align: center;
+}
+
+.patient-table {
+  width: 100%;
+  max-width: 1000px;
+  border-collapse: collapse;
+  margin-top: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.patient-table th,
+.patient-table td {
+  padding: 12px 15px;
+}
+
+.patient-table th {
+  background-color: var(--primary-color);
+  color: #fff;
+}
+
+.patient-table tr:nth-child(even) {
+  background-color: #ffe6f0;
+}
+
+.patient-table tr:hover {
+  background-color: #ffd1e0;
+}
+
+.patient-row {
+  cursor: pointer;
+}
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.3);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  background-color: #fff;
+  padding: 25px;
+  border-radius: 15px;
+  width: 90%;
+  max-width: 500px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.close-btn {
+  padding: 8px 16px;
+  margin-top: 15px;
+  border: none;
+  background-color: var(--primary-color);
+  color: #fff;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.close-btn:hover {
+  background-color: #ff85b0;
+}
